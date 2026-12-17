@@ -546,16 +546,32 @@ h1, h2, h3, h4 {
   height: 100%;
   object-fit: cover;
   z-index: 0;
-  opacity: 0.42;
-  filter: saturate(0.75) contrast(1.08);
+  opacity: 1;
+  filter: contrast(1.04);
 }
 
 .hero__scrim {
   position: absolute;
   inset: 0;
   z-index: 0;
-  background: linear-gradient(108deg, rgba(13, 21, 32, 0.93) 0%, rgba(13, 21, 32, 0.78) 55%, rgba(13, 21, 32, 0.48) 100%);
+  background: linear-gradient(108deg, rgba(13, 21, 32, 0.42) 0%, rgba(13, 21, 32, 0.22) 55%, rgba(13, 21, 32, 0.10) 100%);
   pointer-events: none;
+}
+
+.hero__panel {
+  background: rgba(13, 21, 32, 0.78);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-lg);
+  padding: 26px 22px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+}
+
+@media (min-width: 768px) {
+  .hero__panel {
+    padding: 36px 34px;
+  }
 }
 
 .hero::after {
